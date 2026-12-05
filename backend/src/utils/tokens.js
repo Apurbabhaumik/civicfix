@@ -1,6 +1,6 @@
-const jwt = require('jsonwebtoken');
-const crypto = require('crypto');
-const env = require('../config/env');
+const jwt = require("jsonwebtoken");
+const crypto = require("crypto");
+const env = require("../config/env");
 
 // --- Access token: short-lived, sent in the Authorization header, carries
 //     identity + role so middleware can authorize without a DB hit on every
@@ -9,7 +9,7 @@ function signAccessToken(user) {
   return jwt.sign(
     { sub: user._id.toString(), role: user.role },
     env.jwt.accessSecret,
-    { expiresIn: env.jwt.accessExpiresIn }
+    { expiresIn: env.jwt.accessExpiresIn },
   );
 }
 
@@ -34,17 +34,18 @@ function verifyRefreshToken(token) {
 // We never store the raw refresh token anywhere persistent — only a SHA-256
 // hash of it. Even a database leak can't be replayed into a valid session.
 function hashToken(token) {
-  return crypto.createHash('sha256').update(token).digest('hex');
+  return crypto.createHash("sha256").update(token).digest("hex");
 }
 
-const REFRESH_COOKIE_NAME = 'cf_refresh_token';
+const REFRESH_COOKIE_NAME = "cf_refresh_token";
 
 function refreshCookieOptions() {
   return {
     httpOnly: true,
-    secure: env.nodeEnv === 'production',
-    sameSite: env.nodeEnv === 'production' ? 'strict' : 'lax',
-    path: '/api/v1/auth', // only sent to auth routes that need it
+    secure: env.nodeEnv === "production",
+    sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
+    secure: process.env.NODE_ENV === "production",
+    path: "/api/v1/auth", // only sent to auth routes that need it
     maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days, mirrors JWT_REFRESH_EXPIRES_IN default
   };
 }
