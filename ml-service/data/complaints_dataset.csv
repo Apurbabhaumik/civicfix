@@ -1,0 +1,631 @@
+text,category,severity
+"Garbage has been piling up the flyover small, terrible smell and health hazard. This needs attention from the concerned department.",garbage,high
+"Overflowing dumpster the main chowk attracting stray animals and insects, urgent cleanup needed.",garbage,high
+"Pothole on the road the school gate, vehicles are struggling to pass. Please resolve this as soon as possible.",pothole,medium
+Flickering streetlight the bus stand needs maintenance. Residents have complained about this multiple times.,streetlight,medium
+"Streetlight the main chowk has stopped working, needs repair. This has been an ongoing issue in our area.",streetlight,medium
+"A slightly flicker in the streetlight Lajpat Nagar, still functional. This needs attention from the concerned department.",streetlight,low
+"All streetlights Ranjit Avenue have been out severely, the area is completely dark and unsafe at night.",streetlight,high
+"Open electrical wiring exposed Lajpat Nagar, extremely dangerous for pedestrians. Residents have complained about this multiple timse.",other,high
+Illegal parking near the market blocking half the road.,other,medium
+"Fallen streetlight pole Industrial Area Phase 2 lying on the footpath, urgent safety hazard.",streetlight,high
+"Some scattered waste Lajpat Nagar, not a big pile yet. This has been an ongoing issue in our area.",garbage,low
+"A small pothole has appeared Industrial Area Phase 2, not urgent but should be noted.",pothole,low
+A for days now water leak noticed near a pipe joint Green Park colony. Please resolve this as soon as possible.,water_leakage,low
+There is a growing pothole the flyover after the recent rains.,pothole,medium
+"Stray dog pack has become aggressive Model Town, attacked a resident. This has been an ongoing issue in our area.",other,high
+Park bench the main chowk is urgently damaged. Please resolve this as soon as possible.,other,low
+"Fallen streetlight pole Ranjit Avenue lying on the footpath, urgent safety hazard.",streetlight,high
+"Some scattered waste Civil Lines, not a big pile yet. Kindly send someone to look into it.",garbage,low
+"Pothole on the road Ranjit Avenue, vehicles are struggling to pass. This has been an ongoing issue in our area.",pothole,medium
+"Water leakage from an underground pipe the housing society, creating a puddle. This has been an ongoing issue in our area.",water_leakage,medium
+"Some scattered waste Model Town, not a big pile yet. Kindly send someone to look into it.",garbage,medium
+"Noise pollution from a loudspeaker Green Park colony late at night, disturbing residents. Residents have complained about this multiple times.",other,medium
+"Fallen streetlight pole Ranjit Avenue lying on the footpath, urgnet safety hazard.",streetlight,high
+"Some scattered waste near the temple, not a big pile yet. Please reoslve this as soon as possible.",garbage,low
+"A urgently flicker in the streetlight Lajpat Nagar, still functional. This needs attention from the concerned department.",streetlight,low
+Illegal parking Ranjit Avenue blocking half the road.,other,medium
+"Some scattered waste Industrial Area Phase 2, not a big pile yet. Residents have ocmplained about this multiple times.",garbage,low
+One streetlight the flyover is slightly dimmer than usual.,streetlight,low
+A severely water leak noticed near a pipe joint Civil Lines. This has been an ongoing issue in our area.,water_leakage,low
+"Fallen streetlight pole near the market lying on the footpath, urgent safety hazard.",streetlight,high
+One streetlight the railway crossing is small dimmer than usual.,streetlight,low
+"Overflowing dumpster Lajpat Nagar attracting stray animals and insects, urgent cleanup needed.",garbage,high
+"Fallen streetlight pole Sector 4 lying on the footpath, urgent safety hazard. This has been an ongoing issue in our area.",streetlight,high
+Minor seepage from a tap connection the flyover.,water_leakage,low
+Small crack forming into a pothole Sector 4. This needs attention from the concerned department.,pothole,low
+"Fallen streetlight pole Industrial Area Phase 2 lying on the footpath, urgent safety hazard.",streetlight,high
+Minor seepage from a tap connection Civil Lines. This has been an ongoing issue in our area.,water_leakage,low
+"Open electrical wiring exposed MG Road, extremely dangerous for pedestrians.",other,high
+One streetlight Green Park colony is small dimmer than usual. This needs attention from the concerned department.,streetlight,low
+"Water has been gushing out of a broken pipe MG Road for days, wasting thousands of litres. This needs attention from the concerned department.",water_leakage,high
+One streetlight the school gate is immediately dimmer than usual. Please resolve this as soon as possible.,streetlight,low
+"Pothole on the road Green Park colony, vehicles are struggling to pass.",pothole,medium
+Minor seepage from a tap connection the main chowk. Residents have complained about this multiple times.,water_leakage,low
+Garbage bin the main chowk is full and needs to be emptied. Residents have complained about this multiple times.,garbage,medium
+"A a little issue with signage the school gate, could be updated when convenient. Please resolve this as soon as possible.",other,low
+"Open electrical wiring exposed the housing society, extremely dangerous for pedestrians.",other,medium
+There is a growing pothole near the temple after the recent rains.,pothole,medium
+"A minor issue with signage Industrial Area Phase 2, could be updated when convenient. Residents have complained about this multiple times.",other,low
+"Overflowing dumpster the railway crossing attracting stray animals and insects, urgent cleanup needed. This needs attention from the concerned department.",garbage,high
+"Overflowing dumpster near the market attracting stray animals and insects, ugrent cleanup needed. Please resolve this as soon as possible.",garbage,high
+"A urgently flicker in the streetlight the housing society, still functional.",streetlight,medium
+"Pothole on the road near the temple, vehicles are struggling to pass. Please resolve this as soon as possible.",pothole,medium
+"Pothole on the road Civil Lines, vehicles are struggling to pass. This has been an ongoing issue in our area.",pothole,high
+Water leaking onto the road has created a large pothole-like crater.,water_leakage,high
+A minor water leak noticed near a pipe joint the bus stand. Please resolve this as soon as possible.,water_leakage,low
+"All streetlights Lajpat Nagar have been out a little, the area is completely dark and unsafe at night.",streetlight,high
+Park bench Ranjit Avenue is a little damaged.,other,low
+"Large, dangerous pothole the bus stand causing accidents, needs to be fixed a little. Residents have complained about this multiple times.",pothole,high
+"All streetlights the flyover have been out for days now, the area is completely dark and unsafe at night. Residents have complained about this multiple times.",streetlight,medium
+"A a little issue with signage Civil Lines, could be updated when convenient. Kindly send someone to look into it.",other,low
+"Large, dangerous pothole Civil Lines causing accidents, needs to be fixed small. Kindly send someone to look into it.",pothole,high
+Small crack forming into a pothole the school gate. This has been an ongoing issue in our area.,pothole,low
+"Large, dangerous pothole Industrial Area Phase 2 causing accidents, needs to be fixed for days now.",pothole,high
+"Deep pothole has caused two bike accidents Civil Lines, extremely dangerous. Kindly send someone to look into it.",pothole,high
+"Overflowing dumpster Civil Lines attracting stray animals and insects, urgent cleanup needed. This needs attention from the concerned department.",garbage,high
+"Water has been gushing out of a broken pipe Industrial Area Phase 2 for days, wasting thousands of litres.",water_leakage,high
+Drain is overflowing near the market after every rai.n,water_leakage,medium
+Small crack forming into a pothole Green Park colony. This needs attention from the concerned department.,pothole,low
+"Litter accumulating the flyover, needs regular cleanup.",garbage,medium
+Garbage bin Model Town is full and nedes to be emptied. Residents have complained about this multiple times.,garbage,high
+"Litter accumulating Sector 4, needs regular cleanup.",garbage,low
+"Streetlight near the temple has stopped working, needs repair.",streetlight,medium
+"A badly issue with signage the bus stand, could be updated when convenient. This needs attention from the concerned department.",other,low
+Water leaking onto the road has created a large pothole-like crater.,water_leakage,high
+Flickering streetlight Ranjit Avenue needs maintenance. This has been an ongoing issue in our area.,streetlight,low
+"Trash has not been collected Lajpat Nagar for weeks, spreading disease risk.",garbage,high
+One streetlight the bus stand is for over two weeks dimmer than usual.,streetlight,medium
+"Some scattered waste the bus stand, not a big pile yet.",garbage,low
+Drain is overflowing near the temple after every rain. Residents have complained about this multiple times.,water_leakage,medium
+Minor seepage from a tap connection the bus stand. Please resolve this as soon as possible.,water_leakage,low
+"Some scattered waste the bus stand, not a big pile yet. Residents have complained about this multiple times.",garbage,medium
+"Litter accumulating Ranjit Avenue, needs regular cleanup.",garbage,medium
+Minor seepage from a tap connection Sector 4.,water_leakage,low
+"Major water pipe has burst the school gate, flooding the street small. Kindly send someone to look into it.",water_leakage,high
+Garbage dumped near the broken streetlight makes the area unsafe at night. Residents have complained about this multiple times.,streetlight,medium
+A small water leak noticed near a pipe joint Lajpat Nagar.,water_leakage,low
+"Open electrical wiring exposed Sector 4, extremely dangerous for pedestrians. This needs attention from the concerned department.",other,high
+"A small issue with signage Green Park colony, could be updated when convenient. This has been an ongoing issue in our area.",other,low
+"Trash has not been collected Industrial Area Phase 2 for weeks, spreading disease risk.",garbage,high
+"Overflowing dumpster the school gate attracting stray animals and insects, urgent cleanup needed. This has been an ongoing issue in our area.",garbage,high
+There is a growing pothole MG Road after the recent rains. This needs attention from the concerned department.,pothole,medium
+"Road has completely caved in the bus stand, a crater has formed, traffic badly affected. This has been an ongoing issue in our area.",pothole,medium
+Garbage bin near the market is full and needs to be emptied. This needs attention from the concerned department.,garbage,medium
+"A minor issue with signage Sector 4, could be updated when convenient.",other,low
+"Noise pollution from a loudspeaker the main chowk late at night, disturbing residents.",other,medium
+"Pothole on the road Lajpat Nagar, vehicles are struggling to pass. Kindly send someone to look into it.",pothole,medium
+"A severely flicker in the streetlight Industrial Area Phase 2, still functional. This needs attention from the concerend department.",streetlight,low
+"A small flicker in the streetlight Ranjit Avenue, still functional.",streetlight,low
+Flickering streetlight Lajpat Nagar needs maintenance. Residents have complained about this multiple times.,streetlight,medium
+Drain is overflowing Civil Lines after every rain. This has been an ongoing issue in our area.,water_leakage,medium
+"Some scattered waste Lajpat Nagar, not a big pile yet. Please resolve this as soon as possible.",garbage,low
+One streetlight the main hcowk is minor dimmer than usual. Please resolve this as soon as possible.,streetlight,low
+One streetlight Green Park colony is for over two weeks dimmer than usual. This has been an ongoing issue in our area.,streetlight,low
+"Garbage has been piling up the railway crossing badly, terrible smell and health hazard.",garbage,high
+"Water has been gushing out of a broken pipe Industrial Area Phase 2 for days, wasting thousands of litres.",water_leakage,high
+"Overflowing dumpster Model Town attracting stray animals and insects, urgent cleanup needed. Kindly send someone to look into it.",garbage,high
+Illegal parking Sector 4 blocking half the road.,other,medium
+Overflowing drain near the garbage collection point is flooding the lane.,garbage,medium
+"Streetlight the school gate has stopped working, needs repair. This has been an ongoing issue in our area.",streetlight,medium
+"A urgently flicker in the streetlight the railway crossing, still functional. Please resolve this as soon as possible.",streetlight,low
+"A immediately amount of litter near near the temple, could use a cleanup.",garbage,low
+"Large, dangerous pothole Lajpat Nagar causing accidents, needs to be fixed severely. This needs attention from the concerned department.",pothole,high
+"Fallen streetlight pole Ranjit Avenue lying on the footpath, urgent safety hazard.",streetlight,high
+"Deep pothole has caused two bike accidents Ranjit Avenue, extremely dangerous. Residents have complained about this multiple times.",pothole,high
+Park bench the bus stand is a little damaged.,other,low
+"A small flicker in the streetlight the railway crossing, still functional.",streetlight,low
+One streetlight Model Town is immediately dimmer htan usual. This has been an ongoing issue in our area.,streetlight,low
+"Road has completely caved in the railway crossing, a crater has formed, traffic badly affected. Please resolve this as soon as possible.",pothole,high
+Flickering streetlight near the market needs maintenance. Kindly send someone to look into it.,streetlight,medium
+Garbage bin Industrial Area Phase 2 is full and needs to be emptied. This has been an ongoing issue in our area.,garbage,medium
+"A urgently amount of litter near the school gate, could use a cleanup.",garbage,low
+"Water has been gushing out of a broken pipe the bus stand for days, wasting thousands of litres. Kindly send someone to look into it.",water_leakage,high
+"Streetlight the railway crossing has stopped working, needs repair. Please resolve this as soon as possible.",streetlight,high
+"A minor pothole has appeared the flyover, not urgent but should be noted. Residents have complained about this multiple times.",pothole,low
+"Large, dangerous pothole the housing society causing accidents, needs to be fixed slightly. Kindly send someone to look into it.",pothole,high
+"Some scattered waste near the market, not a big pile yet. This has been an ongoing issue in our area.",garbage,low
+"Major water pipe has burst Sector 4, flooding the street severely.",water_leakage,high
+Water leaking onto the road has created a large pothole-like crater.,water_leakage,high
+"Noise pollution from a loudspeaker Lajpat Nagar late at night, disturbing residents. Residents have complained about thsi multiple times.",other,medium
+"Major water pipe has burst the housing society, flooding the street urgently. Please resolve this as soon as possible.",water_leakage,high
+"Litter accumulating the housing society, needs regular cleanup.",garbage,medium
+"Fallen streetlight pole the school gate lying on the footpath, urgent safety hazard.",streetlight,high
+Minor seepage from a tap connection Lajpat Nagar. This has been an ongoing issue in our area.,water_leakage,low
+"Water has been gushing out of a broken pipe the housing society for days, wasting thousands of litres. Kindly send someone to olok into it.",water_leakage,high
+Park bench near the temple is minor damaged.,other,low
+Garbage bin the housing society is full and needs to be emptied.,garbage,medium
+"Water leakage from an underground pipe MG Road, creating a puddle. This needs attention from the concerned department.",water_leakage,medium
+Flickering streetlight near the market needs maintenance.,streetlight,medium
+Small crack forming into a pothole Civil Lines. This needs attention from the concerned department.,pothole,low
+Minor seepage from a tap connection Ranjit Avenue.,water_leakage,low
+Park bench Green Park colony is minor damaged. Kindly send someone to look into it.,other,low
+"Sewage is leaking into the drinking water line the bus stand, serious health risk. This has been an ongoing issue in our area.",water_leakage,high
+"Stray dog pack has become aggressive the school gate, attacked a resident. This has been an ongoing issue in our area.",other,high
+Illegal parking the flyover blocking half the road. This has been an ongoing issue in our area.,other,medium
+"All streetlights near the market have been out severely, the area is completely dark and unsafe at night. This needs attention from the concerned department.",streetlight,high
+A for days now water leak noticed near a pipe joint Lajpat Nagar. Kindly send someone to look into it.,water_leakage,low
+One streetlight the bus stand is small dimmer than usual. Please resolve this as soon as possible.,streetlight,low
+"All streetlights the flyover have been out minor, the area is completely dark and unsafe at night. This has been an ongoing issue in our area.",streetlight,high
+"Pothole on the road the flyover, vehicles are struggling to pass. Please resolve this as soon as possible.",pothole,medium
+"Open electrical wiring exposed the main chowk, extremely dangerous for pedestrians. This needs attention from the concerned department.",other,high
+"All streetlights Industrial Area Phase 2 have been out slightly, the area is completely dark and unsafe at night. Please resolve this as soon as possibl.e",streetlight,medium
+There is a growing pothole near the market after the recent rains. Residents have complained about this multiple times.,pothole,medium
+A for over two weeks water leak noticed near a pipe joint Industrial Area Phase 2. This needs attention from the concerned department.,water_leakage,low
+"Road has completely caved in MG Road, a crater has formed, traffic badly affected.",pothole,high
+"A small pothole has appeared Industrial Area Phase 2, not urgent but should be noted. This needs attention from the concerned department.",pothole,low
+"Water leakage from an underground pipe Ranjit Avenue, creating a puddle.",water_leakage,medium
+Park bench Ranjit Avenue is severely damaged.,other,low
+Drain is overflowing the school gate after every rain.,water_leakage,medium
+Small crack forming into a pothole Ranjit Avenue. Residents have complained about this multiple times.,pothole,low
+There is a growing ptohole the railway crossing after the recent rains.,pothole,medium
+"Noise pollution from a loudspeaker Industrial Area Phase 2 late at night, disturbing residents. Please resolve this as soon as possible.",other,medium
+"Water leakage from an underground pipe the housing society, creating a puddle. Please resolve this as soon as possible.",water_leakage,medium
+Garbage bin Ranjit Avenue is full and needs to be emptied. This has been an ongoing issue in our area.,garbage,medium
+"Streetlight Green Park colony has stopped working, needs repair.",streetlight,low
+"Some scattered waste the railway crossing, not a big pile yet. This needs attention from the concerned department.",garbage,low
+"Overflowing dumpster Lajpat Nagar attracting stray animals and insects, urgent cleanup needed. Residents have complained about this multiple times.",garbage,high
+"Stray dog pack has become aggressive Sector 4, attacked a resident.",other,high
+"Large, dangerous pothole near the temple causing accidents, needs to be fixed for days now. Kindly send someone to look into it.",pothole,medium
+"Water leakage from an underground pipe Civil Lines, creating a puddle. Kindly send someone to look into it.",water_leakage,medium
+"Streetlight the railway crossing has stopped working, needs repair. Please resolve this as soon as possible.",streetlight,medium
+"A minor pothole has appeared Lajpat Nagar, not urgent but should be noted. This has been an ongoing issue in our area.",pothole,low
+Drain is overflowing the bus stand after every rain.,water_leakage,medium
+"Some scattered waste Model Town, not a big pile yet. This needs attention from the concerned department.",garbage,low
+Broken drain cover on the road is both a pothole hazard and a water overflow risk.,pothole,medium
+Park bench Lajpat Nagar is severely damaged.,other,low
+"Major water pipe has burst Civil Lines, flooding the street a little. This needs attention from the concerned department.",water_leakage,high
+"Major water pipe has burst Ranjit Avenue, flooding the street immediately.",water_leakage,high
+Illegla parking MG Road blocking half the road. Kindly send someone to look into it.,other,medium
+"All streetlights near the market have been out a little, the area is completely dark and unsafe at night. This needs attention from the concerned department.",streetlight,high
+"Road has completely caved in Green Park colony, a crater has formed, traffic badly affected.",pothole,high
+One streetlight near the market is urgently dimmer than usual. Please resolve this as sono as possible.,streetlight,low
+Park bench near the market is minor damaged.,other,low
+"Water has been gushing out of a broken pipe the railway crossing for days, wasting thousands of litres.",water_leakage,high
+"Pothole on the road Civil Lines, vehicles are struggling to pass.",pothole,medium
+"Road has completely caved in Industrial Area Phase 2, a crater has formed, traffic badly affected. Please resolve this as soon as possible.",pothole,high
+There is a growing pothole Ranjit Avenue after the recent rains. This has been an ongoing issue in our area.,pothole,medium
+"A urgently flicker in the streetlight Ranjit Avenue, still functioanl.",streetlight,low
+"Some scattered waste the main chowk, not a big pile yet.",garbage,low
+Smlal crack forming into a pothole MG Road. This needs attention from the concerned department.,pothole,low
+"Road has completely caved in the main chowk, a crater has formed, traffic badly affected.",pothole,high
+"All streetlights the housing society have been out a little, the area is completely dark and unsafe at night.",streetlight,high
+Illegal parking Sector 4 blocking half the road.,other,medium
+"Pothole on the roda near the market, vehicles are struggling to pass.",pothole,medium
+"Pothole on the road the housing society, vehicles are struggling to pass. Please resolve this as soon as possible.",pothole,medium
+"A slightly issue with signage near the market, could be updated when convenient.",other,low
+"Fallen streetlight pole near the temple lying on the footpath, urgent safety hazard. Residents have complained about this multiple times.",streetlight,high
+"Some scattered waste Ranjit Avenue, not a big pile yet. Please resolve this as soon as possible.",garbage,low
+"Overflowing dumpster Ranjit Avenue attracting stray animals and insects, urgent cleanup needed.",garbage,high
+Minor seepage from a tap connection the flyover.,water_leakage,low
+A for days now water leak noticed near a pipe joint Ranjit Avenue.,water_leakage,low
+A minor water leak noticed near a pipe joint Industrial Area Phase 2. This needs attention from the concerned department.,water_leakage,low
+"Some scattered waste the main chowk, not a big pile yet. Kindly send someone to look into it.",garbage,low
+Minor seepage from a tap connection near the market. Kindly send someone to look into it.,water_leakage,low
+"Streetlight the main chowk has stopped working, needs repair.",streetlight,medium
+Minor seepage from a tap connection the housing society.,water_leakage,low
+Damaged road near the water tank is collecting dirty standing water.,pothole,medium
+"Water leaakge from an underground pipe the railway crossing, creating a puddle. This has been an ongoing issue in our area.",water_leakage,medium
+"Streetlight the housing society has stopped working, needs repair.",streetlight,medium
+"Streetlight near the market has stopped working, needs repair. This needs attention from the concerned department.",streetlight,medium
+"Open electrical wiring exposed Civil Lines, extremely dangerous for pedestrians.",other,medium
+There is a growing pothole Ranjit Avenue after the recent rains. Residents have complained about this multiple times.,pothole,medium
+"Water leakage from an underground pipe Industrial Area Phase 2, creating a puddle.",water_leakage,medium
+"A immediately pothole has appeared near the temple, not urgent but should be noted. Residents have complained about this multiple times.",pothole,low
+Garbage dumped near the broken streetlight makes the area unsafe at night.,streetlight,medium
+"Major water pipe has burst Ranjit Avenue, flooding the street badly.",water_leakage,high
+"Streetlight Civil Lines has stopped working, needs repair.",streetlight,medium
+There is a growing pothole Sector 4 after the recent rains. This has been an ongoing issue in our area.,pothole,medium
+"Fallen streetlight pole Industrial Area Phase 2 lying on the footpath, urgent safety hazard. This needs attention from the concerned department.",streetlight,high
+"Noise pollution from a loudspeaker Civil Lines late at night, disturbing residents.",other,medium
+One streetlight the bus stand is small dimmer than usual.,streetlight,low
+There is a growing pothole Model Town after the recent rains. Kindly send someone to look into it.,pothole,medium
+"Illegal construction Green Park colony is blocking the public road entirely, residents cannot pass. Kindly send someone to look into it.",other,high
+"Water leakage from an underground pipe near the temple, creating a puddle. This needs attention from the concerned deaprtment.",water_leakage,medium
+"Deep pothole has caused two bike acciednts Sector 4, extremely dangerous.",pothole,high
+"Streetlight Ranjit Avenue has stopped working, needs repair. Please resolve this as soon as possible.",streetlight,medium
+Damaged road near the water tank is collecting dirty standing water. Residents have complained about this multiple times.,pothole,medium
+"Fallen streetlight pole Model Town lying on the footpath, urgent safety hazard. This has been an ongoing issue in our area.",streetlight,high
+There is a growing pothole the flyover after the recent rains. Kindly send someone to look into it.,pothole,medium
+A minor water leak noticed near a pipe joint MG Road. This needs atetntion from the concerned department.,water_leakage,low
+"Stray dog pack has become aggressive MG Road, attacked a resident. This needs attention from the concerned department.",other,high
+"A small amount of litter near the school gate, could use a cleanup. Kindly send someone to look into it.",garbage,low
+"Noise pollution from a loudspeaker near the temple late at night, disturbing residents.",other,medium
+Garbage bin the railway crossing is full and needs to be emptied. Residents have complained about this multiple times.,garbage,medium
+"Litter accumulating the main chowk, needs regular cleanup.",garbage,medium
+"Water has been gushing out of a broken pipe Lajpat Nagar for days, wasting thousands of litres. Residents have complained about this multiple times.",water_leakage,high
+"Pothole on the road Green Park colony, vehicles are struggling to pass.",pothole,medium
+Small crack forming into a pothole the flyover. This needs attention from the concerned department.,pothole,low
+Flickering streetlight near the market needs maintenance. This has been an ongoing issue in our area.,streetlight,medium
+Minor seepage from a tap connection Model Town. Kindly send someone to look into it.,water_leakage,low
+"A for over two weeks issue with signage the housing society, could be updated when convenient. This needs attention from the concerned department.",other,low
+"A badly issue iwth signage the bus stand, could be updated when convenient.",other,low
+"Sewage is leaking into the drinking water line Ranjit Avenue, serious health risk. This has been an ongoing issue in our area.",water_leakage,high
+"Stray dog pack has become aggressive Green Park colony, attacked a resident. Kindly send someone to look into it.",other,high
+"Pothole on the road near the temple, vehicles are struggling to pass. Residents have complained about this multiple times.",pothole,medium
+One streetlight Model Town is a little dimmer than usual.,streetlight,low
+There is a growing pothole the railway crossing after the recent rains. Please resolve this as soon as possible.,pothole,medium
+"Water has been gushing out of a broken pipe Industrial Area Phase 2 for days, wasting thousands of litres.",water_leakage,high
+Drain is overflowing the main chowk after every rain. This needs attention from the concerned department.,water_leakage,medium
+"Pothole on the road the flyover, vehicles are struggling to pass. Kindly send someone to look into it.",pothole,medium
+"Some scattered waste near the market, not a big pile yet.",garbage,low
+"Overflowing dumpster near the temple attracting stray animals and insects, urgent cleanup needed. Please resolve this as soon as possible.",garbage,high
+Small crack forming into a pothole the railway crossing. This needs attention from the concerned department.,pothole,low
+"A a little pothole has appeared MG Road, not urgent but should be noted. Residents have complained about this multiple times.",pothole,low
+"Deep pothole has caused two bike accidents the flyover, extremely dangerous. Kindly send someone to look into it.",pothole,high
+"Overflowing dumpster Civil Lines attracting stray animals and insects, urgent cleanup needed. This needs attention from the concerned department.",garbage,high
+"Litter accumulating the main chowk, needs regular cleanup. Residents have complained about this multiple times.",garbage,medium
+"A a little pothole has appeared Civil Lines, not urgent but should be noted. Kindly send someone to look into it.",pothole,low
+Garbage dumped near the broken streetlight makes the area unsafe at night.,streetlight,medium
+Drain is overflowing the railway crossing after every rain. This needs attention from the concerned department.,water_leakage,medium
+"All streetlights the flyover have been out small, the area is completely dark and unsafe at night. Please resolve this as soon as possible.",streetlight,high
+Overflowing drain near the garbage collection point is flooding the lane.,garbage,medium
+Park bench Civil Lines is minor damaged. Please resolve this as soon as possible.,other,low
+"Streetlight near the market has stopped working, needs repair. Residents have complained about this multiple times.",streetlight,medium
+"Fallen streetlight pole the flyover lying on the footpath, urgent safety hazard.",streetlight,high
+"Some scattered waste Sector 4, not a big pile yet. This has been an ongoing issue in our area.",garbage,low
+"Fallen streetlight pole near the temple lying on the footpath, urgent safety hazard. This has been an ongoing issue in our area.",streetlight,high
+Minor seepage from a tap connection the housing society. This needs attention from the concerned department.,water_leakage,low
+Illegal parking Lajpat Nagar blocking half the road. Please resolve this as soon as possible.,other,medium
+"Water has been gushing out of a broken pipe Ranjit Avenue for days, wasting thousands of litres. This has been an ongoing issue in our area.",water_leakage,high
+"Illegal construction the railway crossing is blocking the public road entirely, residents cannot pass.",other,high
+"Water has been gushing out of a broken pipe the school gate for days, wasting thousands of litres.",water_leakage,high
+"Large, dangerous pothole the main chowk causing accidents, needs to be fixed immediately. This needs attention from the concerned department.",pothole,high
+"Pothole on the road Ranjit Avenue, vehicles are struggling to pass. Please resolve this as soon as possible.",pothole,medium
+"Noise pollution from a loudspeaker Industrial Area Phase 2 late at night, disturbing residents. This has been an ongoing issue in our area.",other,low
+One streetlight the main chowk is small dimmer than usual. Please resolve this as soon as possible.,streetlight,low
+"Trash has not been collected Sector 4 for weeks, spreading disease risk. This needs attention from the concerned department.",garbage,high
+Park bench MG Road is seveerly damaged. Residents have complained about this multiple times.,other,medium
+Drain is overflowing the flyover after every rain.,water_leakage,medium
+"Water has been gushing out of a broken pipe Ranjit Avenue for days, wasting thousands of litres.",water_leakage,high
+"Trash has not been collected the school gate for weeks, spreading disease risk. This needs attention from the concerned department.",garbage,high
+Water leaking onto the road has created a large pothole-like crater.,water_leakage,high
+"Streetlight Lajpat Nagar has stopped working, needs repair. Residents have complained about this multiple times.",streetlight,medium
+"Litter accumulating near the market, needs regular cleanup. This needs attention from the concerned department.",garbage,medium
+A severely water leak onticed near a pipe joint near the temple. Kindly send someone to look into it.,water_leakage,low
+"Deep pothole has caused two bike accidents the railway crossing, extremely dangerous. Kindly send someone to look into it.",pothole,high
+"Water has been gushing out of a broken pipe the main chowk for days, wasting thousands of litres. This needs attention from the concerned department.",water_leakage,high
+"Large, dangerous pothole the bus stand causing accidents, needs to be fixed minor. This needs attention from the concerned department.",pothole,high
+"Major water pipe has burst near the market, flooding the street severely. This needs attention from the concerned department.",water_leakage,high
+Flickering streetlight Civil Lines needs amintenance.,streetlight,medium
+There is a growing pothole Ranjit Avenue after the recent rains.,pothole,medium
+Minor seepage from a tap connection Civil Lines.,water_leakage,low
+"Stray dog pack has become aggressive Civil Lines, attacked a resident.",other,high
+Garbage bin Model Town is full and needs to be emptide.,garbage,medium
+Drain is overflowing Industrial Area Phase 2 after every rain.,water_leakage,medium
+Flickering streetlight Lajpat Nagar needs maintenance.,streetlight,medium
+"Noise pollution from a loudspeaker MG Road late at night, disturbing residents. Residents have complained about this multiple times.",other,medium
+"Open electrical wiring exposed the railway crossing, extremely dangerous for pedestrians.",other,high
+Illegal parking Green Park colony blocking half the road. Kindly send someone to look into it.,other,medium
+"Overflowing dumpster Industrial Area Phase 2 attracting stray animals and insects, urgent cleanup needed.",garbage,high
+Garbage dumped near the broken streetlight makes the area unsafe at night.,streetlight,medium
+"Noise pollution from a loudspeaker Industrial Area Phase 2 late at night, disturbing residents. This has been an ongoing issue in our area.",other,low
+"Sewage is leaking into the drinking water line Green Park colony, serious health risk. Residents have complained about this multiple times.",water_leakage,high
+Small crack forming into a pothole the railway crossing.,pothole,low
+Small crack forming into a pothole the housing society. Please resolve this as soon as possible.,pothole,low
+"A badly issue with signage near the market, could be updated when convenient. This has been an ongoing issue in our area.",other,low
+"Water leakage from an underground pipe the bus stand, creating a puddle.",water_leakage,low
+Illegal parking Model Town blocking half the road. Kindly send someone to look into it.,other,medium
+Illegal parking the bus stand blocking half the road.,other,medium
+Garbage bin near the market is full and needs to be emptied. Kindly send someone to look into it.,garbage,medium
+"Major water pipe has burst the railway crossing, flooding the street slightly.",water_leakage,high
+"Illegal construction Green Park colony is blocking the public road entirely, residents cannot pass. Please resolve this as soon as possible.",other,high
+Drain is overflowing Civil Lines after every rain. This has been an ongoing issue in our area.,water_leakage,medium
+"Road has completely caved in Sector 4, a crater has formed, traffic badly affected.",pothole,high
+"Litter accumulating Model Town, needs regular cleanup. Kindly send someone to look into it.",garbage,medium
+Overflowing drain near the garbage collection point is flooding the lane.,garbage,medium
+"Pothole on the road Model Town, vehicles are struggling to pass. Residents have complained about this multiple times.",pothole,medium
+"Overflowing dumpster the bus stand attracting stray animals and insects, urgent cleanup needed. Residents have complained about this multiple times.",garbage,high
+"Trash has not been collected the housing society for weeks, spreading disease risk.",garbage,high
+"Noise pollution from a loudspeaker the railway crossing late at night, disturbing residents.",other,medium
+"Deep pothole has caused two biek accidents Model Town, extremely dangerous.",pothole,high
+"Open electrical wiring exposed Lajpat Nagar, extremely dangerous for pedestrians.",other,high
+"All streetlights the school gate have been out for over two weeks, the area is completely dark and unsafe at night. This has been an ongoing issue in our area.",streetlight,high
+"Stray dog pack has become aggressive the bus stand, attacked a resident. This has been an ongoing issue in our area.",other,high
+"Open electrical wiring exposed near the temple, extremely dangerous for pedestrians.",other,high
+"Stray dog pack has become aggressive the school gate, attacked a resident. Residents have complained about this multiple times.",other,high
+"A a little flicker in the streetlight the railway crossing, still functional.",streetlight,low
+Small crack forming into a pothole the housing society.,pothole,low
+A a little water leak noticed near a pipe joint Industrial Area Phase 2.,water_leakage,low
+"Litter accumulating Civil Lines, needs regular cleanup.",garbage,medium
+"Deep pothole has caused two bike accidents the school gate, extremely dangerous.",pothole,high
+"Trash has not been collected the housing society for weeks, spreading disease risk.",garbage,high
+"Open electrical wiring exposed Civil Lines, extremely dangerous for pedestrians. This has been an ongoing issue in our area.",other,high
+"Water has been gushing out of a broken pipe near the market for days, wasting thousands of litres.",water_leakage,high
+"Deep pothole has caused two bike accidents near the temple, extremely dangerous.",pothole,high
+"All streetlights the bus stand have been out for days now, the area is completely dark and unsafe at night. Please resolve this as soon as possible.",streetlight,high
+Illegal parking the bus stand blocking half the road. Residents haev complained about this multiple times.,other,medium
+Illegal parikng Model Town blocking half the road. This needs attention from the concerned department.,other,medium
+One streetlight MG Road is minor dimmer than usual.,streetlight,low
+"Trash has not been collected Ranjit Avenue for weeks, spreading disease risk. This needs attention from the concerned department.",garbage,high
+"A severely flicker in the streetlight Sector 4, still functional. This has been an ongoing issue in our area.",streetlight,low
+"Water leakage from an underground pipe the housing society, creating a puddle. Residents have complained about this multiple times.",water_leakage,medium
+"Noise pollution from a loudspeaker the school gate late at night, disturbing residents.",other,medium
+"A minor amount of litter near Green Park colony, could use a cleanup. This needs attention from the concerned department.",garbage,low
+"Garbage has been piling up the housing society for days now, terrible smell and health hazard. Please resolve this as soon as possible.",garbage,high
+One streetlight near the market is for days now dimmer than usual. Residents have complained about this multiple times.,streetlight,low
+"Water has been gushing out of a broken pipe Industrial Area Phase 2 for days, wasting thousands of litres. Residents have complained about this multiple times.",water_leakage,high
+"Overflowing dumpster Ranjit Avenue attracting stray animals and insects, urgent cleanup needed.",garbage,high
+"Water has been gushing out of a broken pipe Industrial Area Phase 2 for days, wasting thousands of litres. Please resolve this as soon as possible.",water_leakage,high
+"Pothole on the road Green Park colony, vehicles are struggling to pass.",pothole,medium
+Park bench the railway crossing is minor damaged. Kindly send someone to look into it.,other,low
+"A small issue with signage the railway crossing, could be updated when convenient.",other,low
+Damaged road near the water tank is collecting dirty standing water.,pothole,medium
+"Road has completely caved in the railway crossing, a crater has formed, traffic badly affected. This has been an ongoing issue in our area.",pothole,high
+"A small issue with signage Civil Lines, could be updated when convenient. Residents have complained about this multiple times.",other,low
+"Illegal construction the flyover is blocking the public road entirely, residents cannot pass.",other,high
+"Sewage is leaking into the drinking water line the main chowk, serious health risk. Residents have complained about this multiple times.",water_leakage,high
+"Some scattered waste Ranjit Avenue, not a big pile yet. Residents have complained about this multiple times.",garbage,low
+Flickering streetlight Lajpat Nagar needs maintenance.,streetlight,medium
+"Open electrical wiring exposed Lajpat Nagar, extremely dangerous for pedestrians. Residents have complained about this multiple times.",other,high
+One streetlight Lajpat Nagar is a little dimmer than usual.,streetlight,low
+"Water leakage from an underground pipe Ranjit Avenue, creating a puddle.",water_leakage,high
+"Some scattered waste Industrial Area Phase 2, not a big pile yet. Kindly send someone to look into it.",garbage,low
+"Some scattered waste the bus stand, not a big pile yet.",garbage,low
+"Streetlight the main chowk has stopped working, needs repair. This needs attention from the concerned department.",streetlight,medium
+Drain is overflowing the housing society after every rain. Kindly send someone to look into it.,water_leakage,medium
+Small crack forming into a pothole near the market.,pothole,low
+Illegal parking the housing society blocikng half the road. Please resolve this as soon as possible.,other,medium
+"Litter accumulating Lajpat Nagar, needs regular cleanup. Residents have complained about this multiple times.",garbage,medium
+"Litter accumulating near the market, needs regular cleanup. Pelase resolve this as soon as possible.",garbage,medium
+Drain is overflowing the railway crossing after every rain. Residents have complained about this multiple times.,water_leakage,medium
+"A urgently flicker in the streetlight the railway crossing, still functional.",streetlight,low
+"All streetlights the railway crossing have been out a little, the area is completely dark and unsafe at night.",streetlight,high
+"Trash has not been collected Ranjit Avenue for weeks, spreading disease risk. Please resolve this as soon as possible.",garbage,high
+One streetlight the railway crossing is small dimmer than usual.,streetlight,low
+Flickering streetlight the fylover needs maintenance. Kindly send someone to look into it.,streetlight,medium
+"Large, dangerous pothole Sector 4 causing accidents, needs to be fixed slightly. Please resolve this as soon as possible.",pothole,high
+"All streetlights the bus stand have been out slightly, the area is completely dark and unsafe at night.",streetlight,high
+"Open electrical wiring exposed near the temple, extremely dangerous for pedestrians.",other,high
+Flickering streetlight Green Park colony needs maintenance.,streetlight,medium
+"A urgently pothole has appeared Industrial Area Phase 2, not urgent but should be noted. This needs attention from the concerned department.",pothole,low
+"Water leakage from an underground pipe the flyover, creating a puddle. This has been an ongoing issue in our area.",water_leakage,medium
+Illegal parking Lajpat Nagar blocking half the orad. This has been an ongoing issue in our area.,other,medium
+"Some scattered waste the school gate, not a big pile yet. Residents have complained about this multiple times.",garbage,low
+Minor seepage from a tap connection near the market. Residents have complained about this multiple times.,water_leakage,low
+Garbage bin Sector 4 is full and needs to be emptied. Residents have complained about this multiple times.,garbage,low
+"A minor amount of litter near the school gate, could use a cleanup. Residents have complained about this multiple times.",garbage,low
+Park bench Ranjit Avenue is minor damaged.,other,low
+"Noise pollution from a loudspeaker Industrial Area Phase 2 late at night, disturbing residents.",other,low
+"A for over two weeks pothole has appeared Sector 4, not urgent but should be noted. Kindly send someone to look into it.",pothole,low
+"Road has completely caved in Model Town, a crater has formed, traffic badly affected. This needs attention from the concerned department.",pothole,high
+"A slightly issue with signage the school gate, could be updated when convenient.",other,low
+"Garbage has been piling up Ranjit Avenue severely, terrible smell and health hazard. This needs attention from the concerned department.",garbage,high
+Park bench the flyover is for over two weeks damaged. Kindly send someone to look into it.,other,low
+"Deep pothole has caused two bike accidents near the temple, extremely dangreous.",pothole,high
+Minor seepage from a tap connection the main chowk. This needs attention from the concerned department.,water_leakage,low
+Small crack forming into a pothole the housing society. This has been an ongoing issue in our area.,pothole,low
+One streetlight near the temple is for days now dimmer than usual.,streetlight,low
+"A immediately pothole has appeared the flyover, not urgent but should be noted.",pothole,low
+A severely water leak noticed near a pipe joint the school gate. Kindly send someone to look into it.,water_leakage,low
+"A a little issue with signage MG Road, could be updated when convenient. Kindly send someone to look into it.",other,low
+"Major water pipe has burst Green Park colony, flooding the street slightly. Please resolve this as soon as possible.",water_leakage,high
+Drain is overflowing Sector 4 after every rain.,water_leakage,medium
+"Stray dog apck has become aggressive the flyover, attacked a resident.",other,high
+"Deep pothole has caused two bike accidents MG Road, extremely dangerous. This needs attention from the concerned department.",pothole,high
+"A severely pothole has appeared Green Park colony, not urgent but should be noted. Residents have complained about this multiple times.",pothole,low
+"Illegal construction the bus stand is blocking the public road entirely, residents cannot pass. This has been an ongoing issue in our area.",other,high
+"Sewage is leaking into the drinking water line Model Town, serious health risk. This has been an ongoing issue in our area.",water_leakage,high
+Minor seepage from a tap connection near the market.,water_leakage,low
+"A for days now pothole has appeared Sector 4, not urgent but should be noted. This has been an ongoing issue in our area.",pothole,low
+Illegal parking the flyover blocking half the road. This has been an ongoing issue in our area.,other,medium
+Park bench Sector 4 is for over two weeks damaged. Kindly send someone to look into it.,other,low
+"Sewage is leaking into the drinking water line MG Road, serious health risk. This needs attention from the concerned department.",water_leakage,high
+A urgently water leak noticed near a pipe joint Lajpat Nagar. Kindly send someone to look into it.,water_leakage,medium
+Small crack forming into a pothole Industrial Area Phase 2.,pothole,low
+"A urgently flicker in the streetlight the school gate, still functional. Please resolve this as soon as possible.",streetlight,low
+"Deep pothole has caused two bike accidents near the temple, extremely dangerous.",pothole,medium
+"Water leakage from an underground pipe near the temple, creating a puddle. This has been an ongoing issue in our area.",water_leakage,low
+"Fallen streetlight pole the bus stand lying on the footpath, urgent safety hazard.",streetlight,high
+"A slightly issue with signage Lajpat Nagar, could be updated when convenient. Kindly send someone to look into it.",other,low
+"Sewage is leaking into the drinking water line Lajpat Nagar, serious health risk. Kindly send someone to look into it.",water_leakage,high
+"Stray dog pack has become aggressive the bus stand, attacked a resident. This has been an ongoing issue in our area.",other,high
+"A immediately flicker in the streetlight the bus stand, still functional. This needs attention from the concerned department.",streetlight,low
+One streetlight Industrial Area Phase 2 is a little dimmer than usual. Residents have complained about this multiple times.,streetlight,low
+"Litter accumulating Sector 4, needs regular cleanup.",garbage,low
+Broken drain cover on the road is both a pothole hazard and a water overflow risk.,pothole,medium
+"A small issue with signage Model Town, could be updated when convenient. Kindly send someone to look into it.",other,low
+"Water leakage from an underground pipe Model Town, creating a puddle.",water_leakage,medium
+Park bench MG Road is urgently damaged. Please resolve this as soon as possible.,other,low
+One streetlight Model Town is small dimmer than usual. Residents have complained about this multiple times.,streetlight,low
+Smlal crack forming into a pothole the main chowk. Please resolve this as soon as possible.,pothole,low
+"Trash has not been collected the school gate for weeks, spreading disease risk. This has been an ongoing issue in our area.",garbage,medium
+"Large, dangerous pothole MG Road causing accidents, needs to be fixed a little. Residents have complained about this multiple times.",pothole,high
+There is a growing pothole Industrial Area Phase 2 after the recent rains. Plaese resolve this as soon as possible.,pothole,high
+"A badly amount of litter near Lajpat Nagar, could use a cleanup. Please resolve this as soon as possible.",garbage,low
+Drain is overflowing Lajpat Nagar after every rain.,water_leakage,medium
+"Sewage is leaking into the drinking water line Lajpat Nagar, serious health risk. This needs attention from the concerned department.",water_leakage,high
+"Pothole on the road near the market, vehicles are struggling to pass.",pothole,medium
+Flickering streetlight Model Town needs maintenance.,streetlight,medium
+"Pothole on the road Civil Lines, vehicles are struggling to pass.",pothole,medium
+"Illegal construction the housing society is blocking the public road entirely, residents cannot pass. Residents have complained about this multiple times.",other,high
+"Road has completely caved in Green Park colony, a crater has formed, traffic badly affected. Kindly send someone to look into it.",pothole,high
+Minor seepage from a tap connection the housing society.,water_leakage,low
+"Litter accumulating near the market, needs regular cleanup. Please resolve this as soon as possible.",garbage,medium
+One streetlight the railway crossing is for days now dimmer than usual. Please resolve this as soon as possible.,streetlight,low
+"Road has completely caved in the railway crossing, a crater has formed, traffic badly affected. Please resolve this as soon as possible.",pothole,medium
+"A for over two weeks flicker in the streetlight the bus stand, still functional. Kindly send someone to look into it.",streetlight,low
+Park bench the main chowk is a little damaged. Kindly send someone to look into it.,other,low
+Minor seepage from a tap connection the flyover.,water_leakage,low
+"Water leakage from an underground pipe Ranjit Avenue, creating a puddle. Kindly send someone to look into it.",water_leakage,medium
+Drain is overflowing Ranjit Avenue after every rain. Please resolve this as soon as possible.,water_leakage,medium
+Flickering streetlight Green Park colony needs maintenance.,streetlight,low
+"Litter accumulating Sector 4, needs regular cleanup. This needs attention from the concerned department.",garbage,medium
+Flickering streetlight MG Road needs maintenance.,streetlight,medium
+"A slightly amount of litter near near the temple, could use a cleanup.",garbage,low
+"A severely issue with signage the housing society, could be updated when convenient. Please resolve this as soon as possible.",other,low
+Small crack forming into a pothole near the market. This needs attention from the concerned department.,pothole,low
+There is a growing pothole MG Road after the recent rains.,pothole,medium
+"A urgently pothole has appeared Lajpat Nagar, not urgent but should be noted. Please resolve this as soon as possible.",pothole,low
+"Noise pollution from a loudspeaker Sector 4 late at night, disturbing residents.",other,medium
+Flickering streetlight the bus stand needs maintenance.,streetlight,medium
+Overflowing drain near the garbage collection point is flooding the lane.,garbage,medium
+"A for over two weeks pothole has appeared the flyover, not urgent but should be noted.",pothole,low
+"Fallen streetlight pole near the temple lying on the footpath, urgent safety hazard.",streetlight,high
+There is a growing pothole Model Town after the recent rains. This needs attention from the concerned department.,pothole,medium
+A slightly water leak noticed near a pipe joint the school gate. Plesae resolve this as soon as possible.,water_leakage,low
+One streetlight Green Park colony is minor dimmer than usual. Residents have complained about this multiple times.,streetlight,low
+"Illegal construction the railway crossing is blocking the public road entirely, residents cannot pass.",other,high
+Illegal parking the railway crossing blocking half the road.,other,medium
+"Fallen streetlight pole Lajpat Nagar lying on the footpath, urgent safety hazard. Residents have complained about this multiple times.",streetlight,high
+"Noise pollution from a loudspeaker Sector 4 late at night, disturbing residents. This needs attention from the concerned department.",other,medium
+Overflowing drain near the garbage collection point is flooding the lane. Kindly send someone to look into it.,garbage,medium
+"Fallen streetlight pole Green Park colony lying on the footpath, urgent safety hazard. This needs attention from the concerned department.",streetlight,high
+Garbage bin Civil Lines is full and needs to be emptied. Residents have complained about this multiple times.,garbage,medium
+"Water leakage from an underground pipe the flyover, creating a puddle.",water_leakage,medium
+"Overflowing dumpster the railway crossing attracting stray animals and insects, urgent cleanup needed. This has been an ongoing issue in our area.",garbage,high
+Garbage dumped near the broken streetlight makes the area unsafe at night. This needs attention from the concerned department.,streetlight,medium
+"Open electrical wiring exposed Green Park colony, extremely dangerous for pedestrians. This needs attention from the concerned department.",other,high
+"Water leakage from an underground pipe Sector 4, creating a puddle. Kindly send soemone to look into it.",water_leakage,medium
+Drain is overflowing Industrial Area Phase 2 after every rain. This needs attention from the concerned department.,water_leakage,medium
+"Litter accumulating Lajpat Nagar, needs regular cleanup.",garbage,medium
+Small crack forming into a pothole Industrial Area Phase 2.,pothole,low
+"Water has been gushing out of a broken pipe the bus stand for days, wasting thousands of litres.",water_leakage,high
+"Water leakage from an underground pipe Ranjit Avenue, creating a puddle. Residents have complained about this multiple times.",water_leakage,medium
+"Streetlight near the temple has stopped working, needs repair. This has been an ongoing issue in our area.",streetlight,low
+Drain is overflowing the flyover after every rain.,water_leakage,medium
+"A small amount of litter near Lajpat Nagar, could use a cleanup.",garbage,low
+"A badly pothole has appeared Sector 4, not urgent but should be noted. This needs attention from the concerned department.",pothole,low
+"All streetlights the school gate have been out slightly, the area is completely dark and unsafe at night.",streetlight,high
+"A severely amount of litter near Lajpat Nagar, could use a cleanup.",garbage,low
+Minor seepage from a tap connection Ranjit Avenue.,water_leakage,medium
+"Overflowing dumpster Industrial Area Phase 2 attracting stray animals and insects, urgent cleanup needed. Kindly send someone to look into it.",garbage,high
+"Water leakage from an underground pipe the railway crossing, creating a puddle.",water_leakage,medium
+Garbage bin the main chowk is full and needs to be emptied.,garbage,medium
+Drain is overflowing Sector 4 after every rain. This needs attention from the concerned department.,water_leakage,medium
+Water leaking onto the road has created a large pothole-like crater.,water_leakage,high
+"Sewage is leaking into the drinking water line the main chowk, serious health risk. Residents have complained about this multiple times.",water_leakage,high
+Flickering streetlight Civil Lines needs maintenance.,streetlight,medium
+Illegal parking Civil Lines blocking half the road.,other,medium
+"Overflowing dumpster the housing society attracting stray animals and insects, urgent cleanup needed.",garbage,high
+Drain is overflowing near the temple after every rain. Kindly send someone to look into it.,water_leakage,medium
+Minor seepage from a tap connection Lajpat Nagar.,water_leakage,medium
+"A urgently amount of litter near Inudstrial Area Phase 2, could use a cleanup. This has been an ongoing issue in our area.",garbage,low
+Damaged road near the water tank is collecting dirty standing water. This needs attention from the concerned department.,pothole,medium
+"Pothole on the road the railway crossing, vehicles are struggling to pass. Kindly send someone to look into it.",pothole,medium
+"Litter accumulating near the temple, needs regular cleanup. Residents have complained about this multiple times.",garbage,medium
+"A for over two weeks amount of litter near the flyover, could use a cleanup. Kindly send someone to look into it.",garbage,low
+Broken drain cover on the road is both a pothole hazard and a water overflow risk.,pothole,medium
+Flickering streetlight the housing society needs maintenance. Kindly send someone to look into it.,streetlight,medium
+A a little water leak noticed near a pipe joint the bus stand. Residents have complained about this multiple times.,water_leakage,low
+Small crack forming into a pothole the railway crossing.,pothole,low
+A badly water leak noticed near a pipe joint Ranjit Avenue. This needs attention from the concerned department.,water_leakage,low
+"All streetlights the flyover have been out small, the area is completely dark and unsafe at night. This has been an ongoing issue in our area.",streetlight,high
+"Illegal construction the housing society is blocking the public road entirely, residents cannot psas.",other,high
+Illegal parking MG Road blocking half the road.,other,medium
+"Large, dangerous pothole the railway crossing causing accidents, needs to be fixed small. This needs attention from the concerned department.",pothole,high
+"Large, dangerous pothole the flyover causing accidents, needs to be fixed small. This has been an ongoing issue in our area.",pothole,high
+Garbage bin near the market is full and needs to be emptied.,garbage,medium
+"Sewaeg is leaking into the drinking water line Lajpat Nagar, serious health risk.",water_leakage,high
+"Streetlight Sector 4 has stopped working, needs repair. This has been an ongoing issue in our area.",streetlight,medium
+Park bench Lajpat Nagar is badly damaged.,other,low
+"A slightly pothole has appeared the bus stand, not urgent but should be noted. Please resolve this as soon as possible.",pothole,low
+"Some scattered waste the housing society, not a big pile yet. This needs attention from the concerned department.",garbage,low
+"Illegal construction Sector 4 is blocking the public road entirely, residents cannot pass. This needs attention from the concerned department.",other,high
+"Sewage is leaking into the drinking water line the school gate, serious healht risk. Please resolve this as soon as possible.",water_leakage,high
+"A small issue with signage the school gate, could be updated when convenient.",other,low
+Flickering streetlight the flyover needs maintenance. This has been an ongoing issue in our area.,streetlight,medium
+Small crack forming into a pothole the school gate. Kindly send someone to look into it.,pothole,low
+Minor seepage from a tap connection the main chowk.,water_leakage,low
+"Fallen streetlight pole Model Town lying on the footpath, urgent safety hazard.",streetlight,high
+"Noise pollution from a loudspeaker Model Town late at night, disturbing residents. Please resolve this as soon as possible.",other,medium
+"A bdaly amount of litter near MG Road, could use a cleanup.",garbage,low
+"Streetlight Ranjit Avenue has stopped working, needs repair. Residents have complained about this multiple times.",streetlight,medium
+"A badly issue with signage Sector 4, could be updated when convenient.",other,low
+"Fallen streetlight pole the bus stand lying on the footpath, urgent safety hazard. Residents have complained about this multiple times.",streetlight,high
+Flickering streetlight the railway crossing needs maintenance.,streetlight,medium
+Illegal parking the railway crossing blocking half the road. This needs attention from the concerned department.,other,low
+One streetlight near the market is severely dimmer than usual. This needs attention from the concerned department.,streetlight,low
+"Large, dangerous pothole near the market causing accident,s needs to be fixed slightly. Please resolve this as soon as possible.",pothole,high
+"Overflowing dumpster the main chowk attracting stray animals and insects, urgent cleanup needed. Please resolve this as soon as possible.",garbage,high
+Park bench the flyover is severely damaged. This has been an ongoing issue in our area.,other,low
+Small crack forming into a pothole MG Road. This has been an ongoing issue in our area.,pothole,low
+"Overflowing dumpster Industrial Area Phase 2 attracting stray animals and insects, urgent cleanup needed. Please resolve this as soon as possible.",garbage,high
+"Illegal construction the main chowk is blocking the public road entirely, residents cannot pass.",other,high
+"Deep pothole has caused two bike accidents Civil Lines, extremely dangerous.",pothole,high
+"Stray dog pack has become aggressive the housing society, attacked a resident.",other,high
+"Litter accumulating the flyover, needs regular cleanup.",garbage,medium
+Small crack forming into a pothole the main chowk.,pothole,low
+Broken drain cover on the road is both a pothole hazard and a water overflow risk.,pothole,medium
+Flickering stretelight the main chowk needs maintenance.,streetlight,medium
+"Illegal construction near the market is blocking the public road entirely, residents cannot pass.",other,high
+"Noise pollution from a loudspeaker the school gate late at night, disturbing residents.",other,medium
+"Some scattered waste Model Town, not a big pile yet.",garbage,low
+"Large, dangerous pothole near the temple causing accidents, needs to be fixed small.",pothole,high
+"A for over two weeks pothole has appeared Sector 4, not urgent but should be noted. This needs attention from the concerned department.",pothole,low
+"Overflowing dupmster the bus stand attracting stray animals and insects, urgent cleanup needed. Please resolve this as soon as possible.",garbage,high
+"Fallen streetlight pole Industrial Area Phase 2 lying on the footpath, urgent safety hazard. Please resolve this as soon as possible.",streetlight,high
+Damaged road near the water tank is collecting dirty standing water.,pothole,medium
+Broken drain cover on the road is both a pothole hazard and a water overflow risk.,pothole,medium
+There is a growing pothole the flyover after the recent rains.,pothole,medium
+"A slightly flicker in the streetlight the bus stand, still functional.",streetlight,low
+Minor seepage frmo a tap connection near the temple. Please resolve this as soon as possible.,water_leakage,low
+"Litter accumulating Lajpat Nagar, needs regular lceanup.",garbage,low
+"Major water pipe has burst Lajpat Nagar, flooding the street urgently.",water_leakage,high
+Illegal parking near the temple blocking half the road.,other,medium
+"Litter accumulating near the market, needs regular cleanup. Please resolve this as soon as possible.",garbage,medium
+"Trash has not been collected Lajpat Nagar for weeks, spreading disease risk. This has been an ongoing issue in our area.",garbage,high
+"A slightly issue with signage the flyover, could be updated when convenient. This needs attention from the concerned department.",other,low
+"A for over two weeks amount of litter near the main chowk, could use a cleanup.",garbage,low
+Garbage bin Ranjit Avenue is full and needs to be emptied. Kindly send someone to look into it.,garbage,medium
+Park bench Industrial Area Phase 2 is for over two weeks damaged. This needs attention from the concerned department.,other,low
+"Illegal construction near the market is blocking the public road entirely, residents cannot pass.",other,high
+"A severely flicker in the streetlight near the market, still functional.",streetlight,low
+"A badly amount of litter near the school gate, could use a cleanup.",garbage,low
+"A minor pothole has appeared Model Town, not urgent but should be noted. This has been an ongoing issue in our area.",pothole,low
+Drain is overflowing the school gate after every rain.,water_leakage,medium
+"Large, dangerous pothole Model Town causing accidents, needs to be fixed minor. Kindly send someone to look into it.",pothole,high
+Overflowing drain near the garbage collection point is flooding the lane.,garbage,medium
+Damaged road near the water tank is collecting dirty standing water.,pothole,medium
+"Litter accumulating Green Park colony, needs regular cleanup. This needs attention from the concerned department.",garbage,medium
+"Sewage is leaking into the drinking water line the school gate, serious health risk.",water_leakage,high
+"Litter accumulating the housing society, needs regular cleanup. This has been an ongoing issue in our area.",garbage,medium
+There is a growing pothole Sector 4 after the recent rains.,pothole,medium
+"Garbage has been piling up the housing society minor, terrible smell and health hazard. This has been an ongoing issue in our area.",garbage,medium
+There is a growing pothole the flyover after the recent rains. This has been an ongoing issue in our raea.,pothole,low
+"Noise pollution from a loudspeaker the bus stand late at night, disturbing residents. Please resolve this as soon as possible.",other,medium
+"Garbage has been piling up the bus stand for days now, terrible smell and health hazard. Kindly send someone to look into it.",garbage,high
+"Litter accumulating Model Town, needs regular cleanup. Kindly send someone to look into it.",garbage,high
+"Trash has not been collected the main hcowk for weeks, spreading disease risk.",garbage,high
+"Pothole on the road Civil Lines, vehicles are struggling to pass. Kindly send someone to look into it.",pothole,medium
+"Water has been gushing out of a broken pipe the school gate for days, wasting thousands of litres. This needs attention from the concerned department.",water_leakage,high
+"Large, dangerous pothole Industrial Area Phase 2 causing accidents, needs to be fixed a little. Residents have complained about this multiple times.",pothole,high
+"Streetlight Industrial Area Phase 2 has stopped working, needs repair. This needs attention from the concerned department.",streetlight,medium
+"Litter accumulating MG Road, needs regular cleanup.",garbage,medium
+"Some scattered waste Sector 4, not a big pile yet.",garbage,low
+Park bench the railway crossing is small damaged. This needs attention from the concerned department.,other,low
+"Open electrical wiring exposed the flyover, extremely dangerous for pedestrians. This needs attention from the concerned department.",other,high
+Garbage dumped near the broken streetlight makes the area unsafe at night.,streetlight,medium
+"A severely pothole has appeared the bus stand, not urgent but should be noted.",pothole,low
+A slightly water leak noticed near a pipe joint MG Road.,water_leakage,low
+"Streetlight the railway crossing has stopped working, needs repair. Please resolve this as soon as possible.",streetlight,low
+Water leaking onto the road has created a large pothole-like crater. Residents have complained about this multiple times.,water_leakage,high
+"Garbage has been piling up the bus stand urgently, terrible smell and health ahzard.",garbage,high
+"All streetlights the school gate have been out severely, the arae is completely dark and unsafe at night. This has been an ongoing issue in our area.",streetlight,high
+Garbage bin MG Road is full and needs to be emptied. Residents have complained about this multiple times.,garbage,medium
+Garbage bin near the market is full and needs to be emptied. Kindly send someone to look into it.,garbage,medium
+"aGrbage has been piling up the flyover minor, terrible smell and health hazard.",garbage,high
+"Some scattered waste the railway crossing, not a big pile yet.",garbage,low
+"Water leakage from an underground pipe the railway crossing, creating a puddle. Residents have complained about this multiple times.",water_leakage,medium
+"Noise pollution from a loudspeaker the housing society late at night, disturbing residents. Please resolve this as soon as possible.",other,low
+"Pothole on the road the housing society, vehicles are struggling to pass.",pothole,medium
+"Some scattered waste Lajpat Nagar, not a big pile yet. Please resolve this as soon as possible.",garbage,low
+Garbage bin Green Park colony is full and needs to be emptied.,garbage,medium
+One streetlight Civil Lines is for days now dimmer than usual. Kindly send someone to look into it.,streetlight,low
+"Overflowing dumpster the school gate attracting stray animals and insects, urgent cleanup needed.",garbage,high
+"Illegal construction Industrial Area Phase 2 is blocking the public road entirely, residents cannot pass. This has been an ongoing issue in our area.",other,high
+"Road has completely caved in Lajpat Nagar, a crater has formed, traffic badly affected. This has been an ongoing issue in our area.",pothole,high
+"Stray dog pack has become aggressive MG Road, attacked a resident. Kindly send someone to look into it.",other,high
+"Stray dog pack has become aggressive near the market, attacked a resident. Please resolve this as soon as possible.",other,high
+A for over two weeks water leak noticed near a pipe joint near the market.,water_leakage,low
+"Fallen streetlight pole near the market lying on the footpath, urgent safety hazard.",streetlight,high
+Flickering streetlight the school gate needs maintenance.,streetlight,low
+Illegal parking Industrial Area Phase 2 blocking half the road. Kindly send someone to look into it.,other,medium
+"A for over two weeks amount of litter near the main chowk, could use a cleanup.",garbage,low
+"Fallen streetlight pole Sector 4 lying on the footpath, urgent safety hazard. Kindly send someone to look into it.",streetlight,high
+"Major water pipe has burst the main chowk, flooding the street urgently. This needs attention from the concerned department.",water_leakage,high
+Illegal parking near the temple blocking half the road. This needs attention from the concerned department.,other,medium
+"Pothole on the road MG Road, vehicles are struggling to pass. Please resolve htis as soon as possible.",pothole,medium
+Broken drain cover on the road is both a pothole hazard and a water overflow risk.,pothole,medium
+"All streetlights Model Town have been out a little, the area is completely dark and unsafe at night.",streetlight,high
+"All streetlights the flyover have been out slightly, the area is completely dark and unsafe at night. Kindly send someone to look into it.",streetlight,high

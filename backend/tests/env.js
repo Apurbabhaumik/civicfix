@@ -1,0 +1,12 @@
+process.env.NODE_ENV = 'test';
+process.env.JWT_ACCESS_SECRET = 'test_access_secret_not_for_production';
+process.env.JWT_REFRESH_SECRET = 'test_refresh_secret_not_for_production';
+process.env.JWT_ACCESS_EXPIRES_IN = '15m';
+process.env.JWT_REFRESH_EXPIRES_IN = '7d';
+process.env.MONGO_URI = 'mongodb://127.0.0.1:27017/civicfix_test_placeholder';
+process.env.OTP_EXPIRES_MIN = '10';
+process.env.OTP_LENGTH = '6';
+process.env.OTP_MAX_ATTEMPTS = '5';
+process.env.MAX_LOGIN_ATTEMPTS = '5';
+process.env.LOCKOUT_MINUTES = '15';
+process.env.CLIENT_URL = 'http://localhost:5173';

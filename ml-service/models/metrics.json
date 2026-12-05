@@ -1,0 +1,128 @@
+{
+  "category_model": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "garbage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 25.0
+      },
+      "other": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "pothole": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      },
+      "streetlight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 25.0
+      },
+      "water_leakage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 25.0
+      }
+    },
+    "labels": [
+      "garbage",
+      "other",
+      "pothole",
+      "streetlight",
+      "water_leakage"
+    ],
+    "confusion_matrix": [
+      [
+        25,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        27,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        25,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        25
+      ]
+    ]
+  },
+  "severity_model": {
+    "accuracy": 0.9206349206349206,
+    "macro_f1": 0.9214995483288165,
+    "per_class": {
+      "high": {
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1-score": 0.975609756097561,
+        "support": 40.0
+      },
+      "low": {
+        "precision": 0.9473684210526315,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9,
+        "support": 42.0
+      },
+      "medium": {
+        "precision": 0.8695652173913043,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.8888888888888888,
+        "support": 44.0
+      }
+    },
+    "labels": [
+      "high",
+      "low",
+      "medium"
+    ],
+    "confusion_matrix": [
+      [
+        40,
+        0,
+        0
+      ],
+      [
+        0,
+        36,
+        6
+      ],
+      [
+        2,
+        2,
+        40
+      ]
+    ]
+  }
+}

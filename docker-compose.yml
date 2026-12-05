@@ -1,0 +1,65 @@
+# Full-stack local deployment. Run with:
+#   docker compose up --build
+# Then visit http://localhost:5173
+#
+# Required: copy backend/.env.example to backend/.env first and fill in
+# JWT secrets (and SMTP credentials if you want real emails instead of
+# console-logged OTPs). See backend/.env.example for details.
+services:
+  mongo:
+    image: mongo:7
+    container_name: civicfix-mongo
+    restart: unless-stopped
+    volumes:
+      - civicfix_mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  ml-service:
+    build: ./ml-service
+    container_name: civicfix-ml-service
+    restart: unless-stopped
+    ports:
+      - '8001:8001'
+
+  backend:
+    build: ./backend
+    container_name: civicfix-backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    environment:
+      # Inside the Docker network, services reach each other by service
+      # name, not localhost — these override whatever's in .env for
+      # container-to-container calls.
+      MONGO_URI: mongodb://mongo:27017/civicfix
+      ML_SERVICE_URL: http://ml-service:8001
+      CLIENT_URL: http://localhost:5173
+    ports:
+      - '5000:5000'
+    depends_on:
+      mongo:
+        condition: service_healthy
+      ml-service:
+        condition: service_started
+    volumes:
+      - civicfix_uploads:/app/uploads
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:5000/api/v1
+    container_name: civicfix-frontend
+    restart: unless-stopped
+    ports:
+      - '5173:80'
+    depends_on:
+      - backend
+
+volumes:
+  civicfix_mongo_data:
+  civicfix_uploads:

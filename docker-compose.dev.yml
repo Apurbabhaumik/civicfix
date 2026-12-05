@@ -1,0 +1,19 @@
+# Local development convenience: spins up MongoDB only, so you don't need
+# to install it natively. Run `docker compose -f docker-compose.dev.yml up -d`,
+# then point backend/.env's MONGO_URI at mongodb://127.0.0.1:27017/civicfix.
+#
+# The full multi-service compose file (backend + frontend + ml-service +
+# mongo) is added in the Dockerization build step, once the ML service
+# and complaint features exist.
+services:
+  mongo:
+    image: mongo:7
+    container_name: civicfix-mongo
+    restart: unless-stopped
+    ports:
+      - '27017:27017'
+    volumes:
+      - civicfix_mongo_data:/data/db
+
+volumes:
+  civicfix_mongo_data:

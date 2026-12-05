@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Public+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/*
+  Design direction: "municipal ledger" — this is a civic complaint system
+  for Indian city government, not a SaaS product. The palette and type
+  are chosen to feel like an official, trustworthy public service (think
+  a well-run city hall counter, a municipal ID card, a transit map) rather
+  than a startup dashboard. Public Sans is the US government design
+  system's own typeface; Fraunces gives headlines the weight of a civic
+  ledger heading without tipping into "editorial blog."
+*/
+@theme {
+  --font-display: 'Fraunces', serif;
+  --font-sans: 'Public Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #122126;
+  --color-ink-soft: #2c3d42;
+  --color-paper: #eef1ea;
+  --color-paper-raised: #f8f9f5;
+  --color-slate: #5c6b67;
+  --color-amber: #c47a1f;
+  --color-amber-soft: #e7c998;
+  --color-teal: #1f6f63;
+  --color-teal-soft: #cde3dc;
+  --color-brick: #a63d2f;
+  --color-brick-soft: #f0d7d2;
+  --color-line: #c7cec6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.ledger-rule {
+  border-top: 1px solid var(--color-line);
+}
+
+.ticket-notch {
+  position: relative;
+}
+.ticket-notch::before,
+.ticket-notch::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: var(--color-paper);
+  border-radius: 999px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.ticket-notch::before { left: -7px; }
+.ticket-notch::after { right: -7px; }
